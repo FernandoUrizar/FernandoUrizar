@@ -4,7 +4,7 @@ Maquetador web junior en Santander, especializado en WordPress, Elementor y come
 
 ## Experiencia reciente
 
-- 140 horas de prácticas en agencia trabajando en proyectos reales con WordPress, Elementor 4 y PrestaShop.
+- 140 horas de prácticas en Disenium trabajando en proyectos reales con WordPress, Elementor 4 y PrestaShop.
 - Repliqué en Elementor una web construida con tecnologías anteriores.
 - Subí y organicé en PrestaShop un catálogo de más de 300 productos con combinaciones, atributos y categorías.
 - Mantenimiento y actualización de páginas web con diseño responsive.
@@ -17,7 +17,7 @@ HTML5 · CSS3 · JavaScript · WordPress · Elementor 4 · PrestaShop · WooComm
 
 ## Proyectos
 
-- **Esenciales:** réplica coherente y mejora de la presentación de una web cultural, realizada con WordPress y Elementor. [Ver proyecto](https://esenciales.madeinsantander.net/)
+- **Esenciales:** réplica coherente y mejora de la presentación de una web cultural, realizada con WordPress y Elementor durante mis prácticas en Disenium. [Ver proyecto](https://esenciales.madeinsantander.net/)
 - **Tienda WooCommerce:** proyecto de comercio electrónico con catálogo, productos variables, carrito y proceso de compra.
 - **Ejercicios de confección web:** prácticas de HTML, CSS y JavaScript realizadas durante mi formación IFCD0110.
 
