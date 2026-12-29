@@ -9,7 +9,7 @@ Maquetador web junior en Santander, especializado en WordPress, Elementor y come
 - Subí y organicé en PrestaShop un catálogo de más de 300 productos con combinaciones, atributos y categorías.
 - Mantenimiento y actualización de páginas web con diseño responsive.
 
-Por confidencialidad, no publico nombres, capturas ni enlaces de proyectos de clientes.
+Por confidencialidad, no publico nombres, capturas ni enlaces de proyectos de clientes, salvo los que tengo permiso para mostrar.
 
 ## Tecnologías
 
@@ -17,6 +17,7 @@ HTML5 · CSS3 · JavaScript · WordPress · Elementor 4 · PrestaShop · WooComm
 
 ## Proyectos
 
+- **Esenciales:** réplica coherente y mejora de la presentación de una web cultural, realizada con WordPress y Elementor. [Ver proyecto](https://esenciales.madeinsantander.net/)
 - **Tienda WooCommerce:** proyecto de comercio electrónico con catálogo, productos variables, carrito y proceso de compra.
 - **Ejercicios de confección web:** prácticas de HTML, CSS y JavaScript realizadas durante mi formación IFCD0110.
 
