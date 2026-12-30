@@ -18,6 +18,7 @@ HTML5 · CSS3 · JavaScript · WordPress · Elementor 4 · PrestaShop · WooComm
 ## Proyectos
 
 - **Esenciales:** réplica coherente y mejora de la presentación de una web cultural, realizada con WordPress y Elementor durante mis prácticas en Disenium. [Ver proyecto](https://esenciales.madeinsantander.net/)
+- **Catálogo PrestaShop (Lusso):** durante mis prácticas en Disenium construí íntegramente la sección de Euromof dentro de la tienda: categorías, atributos y combinaciones, dentro de un catálogo de más de 300 productos. [Ver proyecto](https://prueba.lusso.es/)
 - **Tienda WooCommerce:** proyecto de comercio electrónico con catálogo, productos variables, carrito y proceso de compra.
 - **Ejercicios de confección web:** prácticas de HTML, CSS y JavaScript realizadas durante mi formación IFCD0110.
 
